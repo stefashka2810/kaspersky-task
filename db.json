@@ -1,0 +1,140 @@
+{
+  "groups": [
+    {
+      "id": "1",
+      "name": "Руководство",
+      "description": "Стратегическое планирование, принятие решений и координация между отделами."
+    },
+    {
+      "id": "2",
+      "name": "Разработка",
+      "description": "Фронтенд, бэкенд, инфраструктура и реализация технических задач."
+    },
+    {
+      "id": "3",
+      "name": "Финансы",
+      "description": "Бюджетирование, отчётность и финансовые операции."
+    },
+    {
+      "id": "4",
+      "name": "HR (Кадры)",
+      "description": "Подбор персонала, кадровое администрирование и внутренняя поддержка сотрудников."
+    },
+    {
+      "id": "5",
+      "name": "Дизайн",
+      "description": "Дизайн продуктов, исследование пользователей и визуальные системы."
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "firstName": "Анна",
+      "lastName": "Смирнова",
+      "email": "anna.smirnova@example.com",
+      "position": "Генеральный директор",
+      "createdAt": "2026-03-01T09:15:00Z",
+      "groupName": "Руководство"
+    },
+    {
+      "id": "2",
+      "firstName": "Иван",
+      "lastName": "Петров",
+      "email": "ivan.petrov@example.com",
+      "position": "Фронтенд-разработчик",
+      "createdAt": "2026-03-02T10:20:00Z",
+      "groupName": "Разработка"
+    },
+    {
+      "id": "3",
+      "firstName": "Елена",
+      "lastName": "Кузнецова",
+      "email": "elena.kuznetsova@example.com",
+      "position": "Бэкенд-разработчик",
+      "createdAt": "2026-03-02T11:40:00Z",
+      "groupName": "Разработка"
+    },
+    {
+      "id": "4",
+      "firstName": "Дмитрий",
+      "lastName": "Волков",
+      "email": "dmitry.volkov@example.com",
+      "position": "Финансовый аналитик",
+      "createdAt": "2026-03-03T08:50:00Z",
+      "groupName": "Финансы"
+    },
+    {
+      "id": "5",
+      "firstName": "Мария",
+      "lastName": "Орлова",
+      "email": "maria.orlova@example.com",
+      "position": "HR-менеджер",
+      "createdAt": "2026-03-03T12:05:00Z",
+      "groupName": "HR (Кадры)"
+    },
+    {
+      "id": "6",
+      "firstName": "Никита",
+      "lastName": "Соколов",
+      "email": "nikita.sokolov@example.com",
+      "position": "Продуктовый дизайнер",
+      "createdAt": "2026-03-04T09:30:00Z",
+      "groupName": "Дизайн"
+    },
+    {
+      "id": "7",
+      "firstName": "Ольга",
+      "lastName": "Фёдорова",
+      "email": "olga.fedorova@example.com",
+      "position": "Рекрутер",
+      "createdAt": "2026-03-04T13:10:00Z",
+      "groupName": "HR (Кадры)"
+    },
+    {
+      "id": "8",
+      "firstName": "Сергей",
+      "lastName": "Лебедев",
+      "email": "sergey.lebedev@example.com",
+      "position": "DevOps-инженер",
+      "createdAt": "2026-03-05T07:55:00Z",
+      "groupName": "Разработка"
+    },
+    {
+      "id": "9",
+      "firstName": "Алина",
+      "lastName": "Морозова",
+      "email": "alina.morozova@example.com",
+      "position": "Бухгалтер",
+      "createdAt": "2026-03-05T14:25:00Z",
+      "groupName": "Финансы"
+    },
+    {
+      "id": "10",
+      "firstName": "Павел",
+      "lastName": "Иванов",
+      "email": "pavel.ivanov@example.com",
+      "position": "Офис-менеджер",
+      "createdAt": "2026-03-06T10:45:00Z",
+      "groupName": null
+    },
+    {
+      "id": "11",
+      "firstName": "София",
+      "lastName": "Новикова",
+      "email": "sofia.novikova@example.com",
+      "position": "UX-исследователь",
+      "createdAt": "2026-03-06T15:35:00Z",
+      "groupName": "Дизайн"
+    },
+    {
+      "id": "12",
+      "firstName": "Кирилл",
+      "lastName": "Алексеев",
+      "email": "kirill.alekseev@example.com",
+      "position": "Аналитик данных",
+      "createdAt": "2026-03-07T09:05:00Z",
+      "groupName": null
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
